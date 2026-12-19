@@ -8,5 +8,11 @@
     "account1",
     "account5"
   ],
-  "runs": []
+  "runs": [
+    {
+      "account": "account4",
+      "status": "running",
+      "started_at": "2026-12-19T20:26:53.765103+00:00"
+    }
+  ]
 }
