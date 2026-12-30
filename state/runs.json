@@ -1,18 +1,12 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "order": [
     "account4",
-    "account1",
-    "account3",
     "account5",
     "account2",
-    "account6"
+    "account1",
+    "account6",
+    "account3"
   ],
-  "runs": [
-    {
-      "account": "account4",
-      "status": "running",
-      "started_at": "2026-12-29T20:55:12.902572+00:00"
-    }
-  ]
+  "runs": []
 }
